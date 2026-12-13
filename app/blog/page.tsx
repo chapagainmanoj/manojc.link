@@ -19,7 +19,11 @@ export default function BlogPage() {
 			moreLabel="More posts"
 			basePath="/blog"
 			entries={allBlogs}
-			pinned={["say-hi-to-amigo", "rag-example", "tainted-kernel"]}
+			pinned={[
+				"software-engineer-in-this-era-of-ai",
+				"say-hi-to-amigo",
+				"tainted-kernel",
+			]}
 		/>
 	);
 }
