@@ -77,10 +77,7 @@ export default function Contact() {
 			<Navigation />
 			<main className="max-w-6xl px-6 pt-32 pb-24 mx-auto lg:px-8 md:pt-40">
 				<div className="max-w-2xl animate-fade-up">
-					<p className="text-sm font-medium tracking-wide text-accent-300">
-						Say hello
-					</p>
-					<h1 className="mt-2 text-4xl tracking-tight font-display text-zinc-50 sm:text-5xl">
+					<h1 className="text-4xl tracking-tight font-display text-zinc-50 sm:text-5xl">
 						Let's talk
 					</h1>
 					<p className="mt-4 text-lg leading-8 text-zinc-400">

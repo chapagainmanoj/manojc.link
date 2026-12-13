@@ -1,7 +1,6 @@
 import Link from "next/link";
 import React from "react";
 import { ArrowRight, Github, Linkedin, Mail, Twitter } from "lucide-react";
-import { allBlogs } from "contentlayer/generated";
 import Particles from "./components/particles";
 import { navigation, siteDescription, siteUrl } from "./components/site";
 import { JsonLd, pageMetadata, personSchema } from "./components/seo";
@@ -20,13 +19,6 @@ const socials = [
 ];
 
 export default function Home() {
-	const latest = allBlogs
-		.filter((p) => p.published)
-		.sort(
-			(a, b) =>
-				new Date(b.date ?? 0).getTime() - new Date(a.date ?? 0).getTime(),
-		)[0];
-
 	return (
 		<div className="relative flex flex-col items-center justify-center w-full min-h-screen px-6 py-24 overflow-hidden bg-gradient-to-tl from-black via-zinc-600/20 to-black">
 			<JsonLd
@@ -117,22 +109,6 @@ export default function Home() {
 						</li>
 					))}
 				</ul>
-
-				{latest ? (
-					<Link
-						href={`/blog/${latest.slug}`}
-						className="inline-flex items-center max-w-full gap-2 py-1 pl-1 pr-3 mt-10 text-xs duration-200 border rounded-full border-zinc-800 bg-zinc-900/60 text-zinc-400 hover:border-zinc-600 hover:text-zinc-200 animate-fade-up anim-delay-700 group"
-					>
-						<span className="shrink-0 px-2 py-0.5 rounded-full bg-accent-400/15 text-accent-200 font-medium">
-							Latest
-						</span>
-						<span className="truncate">{latest.title}</span>
-						<ArrowRight
-							size={14}
-							className="duration-200 shrink-0 group-hover:translate-x-0.5"
-						/>
-					</Link>
-				) : null}
 			</div>
 		</div>
 	);

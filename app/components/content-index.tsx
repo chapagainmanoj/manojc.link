@@ -40,10 +40,7 @@ export const ContentIndex: React.FC<Props> = ({
 			<Navigation />
 			<main className="max-w-6xl px-6 pt-32 pb-24 mx-auto lg:px-8 md:pt-40">
 				<div className="max-w-2xl animate-fade-up">
-					<p className="text-sm font-medium tracking-wide text-accent-300">
-						{published.length} {published.length === 1 ? "entry" : "entries"}
-					</p>
-					<h1 className="mt-2 text-4xl tracking-tight font-display text-zinc-50 sm:text-5xl">
+					<h1 className="text-4xl tracking-tight font-display text-zinc-50 sm:text-5xl">
 						{title}
 					</h1>
 					<p className="mt-4 text-lg leading-8 text-zinc-400">{description}</p>
