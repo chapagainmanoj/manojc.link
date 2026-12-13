@@ -1,6 +1,6 @@
 import Link from "next/link";
 import React from "react";
-import { ArrowRight, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail, Twitter } from "lucide-react";
 import Particles from "./components/particles";
 import { navigation, siteDescription, siteUrl } from "./components/site";
 import { JsonLd, pageMetadata, personSchema } from "./components/seo";
@@ -75,16 +75,6 @@ export default function Home() {
 				</p>
 
 				<div className="flex flex-wrap items-center justify-center gap-3 mt-8 animate-fade-up anim-delay-700">
-					<Link
-						href="/projects"
-						className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-black duration-200 rounded-full bg-zinc-100 hover:bg-white group"
-					>
-						See my work
-						<ArrowRight
-							size={16}
-							className="duration-200 group-hover:translate-x-0.5"
-						/>
-					</Link>
 					<Link
 						href="/contact"
 						className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium duration-200 border rounded-full text-zinc-200 border-zinc-700 bg-black/40 hover:border-zinc-500 hover:text-white"
